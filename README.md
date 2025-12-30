@@ -2,6 +2,18 @@
 
 A comprehensive collection of test utilities for UART/serial and CAN bus communication on Linux systems.
 
+## ⚠️ AI-Generated Code Disclaimer
+
+**This project was developed with assistance from Artificial Intelligence tools.**
+
+While the code has been reviewed and tested, users are advised to:
+- ✅ Review and understand the code before deployment in production environments
+- ✅ Thoroughly test the tools in your specific environment
+- ✅ Use caution when testing on critical systems or hardware
+- ✅ Report any issues or bugs encountered
+
+The tools are provided as-is for testing and development purposes. Users assume full responsibility for their use.
+
 ## Overview
 
 This project provides three test tools for debugging and testing serial communication interfaces:
